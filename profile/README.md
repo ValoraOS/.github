@@ -56,7 +56,7 @@ sudo apt install package-name
 Track ValoraOS's community ranking and repository activity:
 
 [![ValoraOS](https://www.distroscope.com/badge/valoraos/rank.svg?lang=en)](https://www.distroscope.com/en/distro/valoraos/)
-![Repo Views](https://komarev.com)
+
 
 
 
