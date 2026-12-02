@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="applee-touch-icon.png" width="90" alt="ValoraOS logo">
+  <img src="assets/applee-touch-icon.png" width="90" alt="ValoraOS logo">
   <br/>
-  <h1>ValoraOS</h1>
-  <p>A Linux-based system focused on performance, aesthetics, and customization.</p>
+    <h1>ValoraOS</h1>
+  <p>A Linux-based system focused on performance, simplicity, and customization.</p>
+
+  [![ValoraOS DistroScope Rank](https://www.distroscope.com/badge/valoraos/rank.svg?lang=en)](https://www.distroscope.com/en/distro/valoraos/)
 </div>
 
 ---
@@ -47,7 +49,14 @@ Example commands:
 ```bash
 sudo apt install package-name
 ```
+---
 
+## 📊 Rankings & Stats
+
+Track ValoraOS's community ranking and repository activity:
+
+[![ValoraOS](https://www.distroscope.com/badge/valoraos/rank.svg?lang=en)](https://www.distroscope.com/en/distro/valoraos/)
+![Repo Views](https://komarev.com)
 
 
 
